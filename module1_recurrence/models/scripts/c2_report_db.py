@@ -26,6 +26,10 @@ basis
 Oncotype 일치: python -m module1_recurrence.models.scripts.c2_report_db agree --db <DB> --pseudo_rs data/tcga/pseudo_rs.csv \
          [--charts <통합 화면>/modules/prescription/data/virtual_hospital/tcga/charts]
 확인: python -m module1_recurrence.models.scripts.c2_report_db show --db <DB> [--patient VH-T0005]
+화면 배포용 시작 DB (통합 화면 git에 올림, 받자마자 화면이 돌아가게):
+  python -m module1_recurrence.models.scripts.c2_report_db seed --db <DB> --out <통합 화면>/modules/recurrence/db/recurrence.db
+  결과(tcga_cv) · 모델 · 고정값만 넣는다. 가상 환자 ↔ TCGA 대응(슬라이드 ID) · TCGA 슬라이드 벡터 · 그림 캐시 · 새 환자는 뺀다
+  (대응표는 mini 규칙대로 공개하지 않음). 그래서 seed DB로는 agree · import-tcga를 다시 돌릴 수 없다 (원래 DB에서 돌리고 seed를 다시 만듦).
 """
 import argparse
 import hashlib
@@ -304,6 +308,22 @@ def cmd_agree(args):
     print(json.dumps({"groups": groups, "by_clinical": by_clinical}), "->", args.db)
 
 
+def cmd_seed(args):
+    out = Path(args.out)
+    out.unlink(missing_ok=True)
+    con = connect(out)
+    con.execute("ATTACH DATABASE ? AS src", (str(args.db),))
+    con.execute("INSERT INTO meta SELECT * FROM src.meta")
+    con.execute("INSERT INTO models SELECT * FROM src.models")
+    n = con.execute("INSERT INTO results SELECT patient_id, NULL, basis, score, gene_z, created_at FROM src.results "
+                    "WHERE basis = 'tcga_cv'").rowcount
+    con.commit()
+    con.execute("DETACH DATABASE src")
+    con.execute("VACUUM")
+    con.close()
+    print(f"results {n} (tcga_cv, 슬라이드 ID 뺌) · meta · models -> {out} ({out.stat().st_size / 1e6:.1f} MB)")
+
+
 def cmd_show(args):
     con = connect(args.db)
     if args.patient:
@@ -322,6 +342,9 @@ def main():
     a = sub.add_parser("means", help="특징 폴더(.h5) → 슬라이드 평균 벡터 npz (서버)")
     a.add_argument("--features", type=Path, required=True)
     a.add_argument("--pattern", default="TCGA-*DX1.h5")
+    a.add_argument("--out", type=Path, required=True)
+    a = sub.add_parser("seed", help="화면 배포용 시작 DB (대응표 · 슬라이드 벡터 · 그림 캐시 뺌)")
+    a.add_argument("--db", type=Path, required=True)
     a.add_argument("--out", type=Path, required=True)
     for name in ("init", "import-tcga", "add", "agree", "show"):
         sp = sub.add_parser(name)
@@ -348,7 +371,7 @@ def main():
         else:
             sp.add_argument("--patient")
     args = ap.parse_args()
-    {"means": cmd_means, "init": cmd_init, "import-tcga": cmd_import_tcga, "add": cmd_add, "agree": cmd_agree, "show": cmd_show}[args.cmd](args)
+    {"means": cmd_means, "init": cmd_init, "import-tcga": cmd_import_tcga, "add": cmd_add, "agree": cmd_agree, "seed": cmd_seed, "show": cmd_show}[args.cmd](args)
 
 
 if __name__ == "__main__":

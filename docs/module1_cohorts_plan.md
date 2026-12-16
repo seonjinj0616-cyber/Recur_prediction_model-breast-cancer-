@@ -687,7 +687,7 @@ SCAN-B 검사 권고 코호트 (점수가 모두 있는 3,053명, 10년 원격 �
 
 **환자 리포트 한 번에 만들기 (2026-12-08, `models/scripts/c2_report*.py`)**
 - 화면: 환자 줄 · ① 실행 조건(HR+/HER2−, H&E 수술 슬라이드, Oncotype 검사 권고) · ② 10년 원격 재발 확률(저 < 5% / 중 5–10% / 고 ≥ 10%) ·
-  ③ 확률 근거(재발 점수의 저위험 평균 대비 SD · 위험비, 점수를 올리고 내린 유전자 type) + 유전자 그림(히트맵 272개, type마다 기여가 큰 4개의 발현 차이 · 가중치 · 기여, 기여 Top 10, type별 기여 합).
+  ③ 확률 근거(재발 점수의 저위험 평균 대비 SD · 위험비, 점수를 올리고 내린 유전자 type) + 유전자 그림(히트맵 272개, type마다 기여가 큰 4개의 발현 차이, type별 기여 합; 기여 Top 10은 화면 카드).
 - 기준 0 = TCGA HR+/HER2− 교차검증 H&E 확률 < 5% 환자 217명 평균. 확률은 HR+만 학습한 H&E 점수(`hr_only_20261117`)의 conditional 재보정. 임상 정보는 화면 표시 · 실행 조건에만 쓰고 확률에는 쓰지 않음.
 - 파일: `c2_report_params.py` (로컬, SCAN-B 재보정 · 저위험 기준 · 유전자 type → `models/c2_report_params.json`, 요약 통계만) /
   `c2_report_fit.py` (서버, TCGA 전체로 점수 모델 · 유전자 모델 학습 → `data/sj/c2_report/models.joblib`) / `c2_report.py` (서버, 슬라이드 → 그림) / `c2_report_figure.py` (그리기).

@@ -1,8 +1,41 @@
-# 데이터는 올리지 않는다: 용량(발현 행렬 · 슬라이드), 라이선스(BCNB 재배포 금지, METABRIC · Rueda 부록 표기 없음)
+# 데이터는 기본으로 올리지 않는다: 용량(발현 행렬 · 슬라이드), 라이선스(BCNB 재배포 금지, METABRIC · Rueda 부록 표기 없음,
+# SEQUOIA · Thennavan 부록 CC BY-NC-ND). 재배포 가능한 작은 표만 아래 예외로 올린다
 # 받는 방법은 module1_recurrence/data/scripts/*_fetch.py, *_download.py 참고
-/data/
+/data/**
+!/data/**/
+# 예외: 재배포 가능한 공개 자료와 그 파생 표만 올린다 (출처 · 라이선스: data/README.md)
+!/data/README.md
+!/data/expr_common_genes.txt
+!/data/tcga/manifest.csv
+!/data/tcga/distant.csv
+!/data/tcga/pseudo_rs.csv
+!/data/tcga/rna_purity.csv
+!/data/tcga/all/manifest.csv
+!/data/tcga/all/rna_purity.csv
+!/data/tcga/other/manifest.csv
+!/data/tcga/other/rna_purity.csv
+!/data/tcga/raw/dx_slides.tsv
+!/data/tcga/raw/rnaseq.tsv
+!/data/tcga/raw/nationwidechildrens.org_clinical_*.txt
+!/data/hsi/*.csv
+!/data/hsi/clinical.xlsx
+!/data/scanb/*.csv
+!/data/scanb/raw/scanb_clinical_2023-01-13.xlsx
+!/data/scanb/raw/Gene.ID.ann.txt
+!/data/scanb/raw/GSE96058-*_series_matrix.txt.gz
 /BCNB/
-/outputs/
+/outputs/**
+!/outputs/module1/
+!/outputs/module1/*
+!/outputs/module1/c2_thresholds/*
+!/outputs/module1/hr_only_20261117/*
+!/outputs/module1/legacy_513/*
+# METABRIC 환자 단위 점수는 올리지 않는다
+/outputs/module1/legacy_513/metabric_c2_score.csv
+# 용량이 큰 결과 (환자별 리포트는 통합 화면의 recurrence.db로 대신)
+/outputs/module1/report/
+/outputs/module1/p_genes/
+/outputs/module1/p_genes_1045/
 *.svs
 *.part
 
@@ -11,4 +44,8 @@ __pycache__/
 .pytest_cache/
 
 # 통합 화면(breast-cancer-multimodal-cdss)용 미리 만든 결과 · 그림 (modules/recurrence/local/outputs)
-/local/
+/local/**
+# 시작용 DB를 다시 만들 때 필요한 모델 · TCGA 슬라이드 평균 벡터 (c2_report_db init / import-tcga)
+!/local/c2_db/
+!/local/c2_db/models.joblib
+!/local/c2_db/tcga_means.npz

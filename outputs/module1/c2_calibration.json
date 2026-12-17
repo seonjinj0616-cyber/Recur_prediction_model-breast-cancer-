@@ -1,0 +1,78 @@
+{
+  "n_calibration": 1547,
+  "n_validation": 1548,
+  "events_validation": 64,
+  "recalibration": {
+    "beta_per_raw_unit": 1.228,
+    "S0_10y": 0.9516,
+    "mean_raw": -0.0322
+  },
+  "validation": {
+    "observed_10y_%": 7.5,
+    "mean_predicted_original_%": 20.2,
+    "mean_predicted_recalibrated_%": 6.4,
+    "calibration_slope": 0.84,
+    "c_index": 0.703,
+    "quintiles_original": [
+      {
+        "predicted_%": 8.4,
+        "observed_%": 2.8
+      },
+      {
+        "predicted_%": 12.6,
+        "observed_%": 1.6
+      },
+      {
+        "predicted_%": 16.5,
+        "observed_%": 7.4
+      },
+      {
+        "predicted_%": 22.5,
+        "observed_%": 11.1
+      },
+      {
+        "predicted_%": 40.8,
+        "observed_%": 15.8
+      }
+    ],
+    "quintiles_recalibrated": [
+      {
+        "predicted_%": 1.9,
+        "observed_%": 2.8
+      },
+      {
+        "predicted_%": 3.1,
+        "observed_%": 1.6
+      },
+      {
+        "predicted_%": 4.4,
+        "observed_%": 7.4
+      },
+      {
+        "predicted_%": 6.7,
+        "observed_%": 11.1
+      },
+      {
+        "predicted_%": 16.2,
+        "observed_%": 15.8
+      }
+    ],
+    "risk_groups": {
+      "low (<5%)": {
+        "n": 898,
+        "events": 17,
+        "observed_10y_%": 3.2
+      },
+      "intermediate (5-10%)": {
+        "n": 397,
+        "events": 22,
+        "observed_10y_%": 12.4
+      },
+      "high (>=10%)": {
+        "n": 253,
+        "events": 25,
+        "observed_10y_%": 15.5
+      }
+    }
+  }
+}

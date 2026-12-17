@@ -1,0 +1,116 @@
+{
+  "tcga_hr_patients": 482,
+  "tcga_distant_10y": 20,
+  "scanb_recommended": 3095,
+  "scanb_events_10y": 127,
+  "sets": {
+    "old_513_r0.3": {
+      "genes": 243,
+      "penalizer": 1.0,
+      "metabric_cv_c_index": 0.7178,
+      "scanb_recommended": {
+        "c_index": 0.718,
+        "95ci": [
+          0.666,
+          0.765
+        ]
+      },
+      "tcga_he_vs_rna_score_r": 0.75,
+      "tcga_distant_he": {
+        "c_index": 0.579,
+        "95ci": [
+          0.426,
+          0.71
+        ]
+      },
+      "tcga_distant_rna": {
+        "c_index": 0.616,
+        "95ci": [
+          0.487,
+          0.737
+        ]
+      }
+    },
+    "hr1045_r0.3": {
+      "genes": 272,
+      "penalizer": 1.0,
+      "metabric_cv_c_index": 0.7209,
+      "scanb_recommended": {
+        "c_index": 0.716,
+        "95ci": [
+          0.662,
+          0.769
+        ]
+      },
+      "tcga_he_vs_rna_score_r": 0.729,
+      "tcga_distant_he": {
+        "c_index": 0.577,
+        "95ci": [
+          0.443,
+          0.717
+        ]
+      },
+      "tcga_distant_rna": {
+        "c_index": 0.606,
+        "95ci": [
+          0.46,
+          0.747
+        ]
+      }
+    },
+    "hr1045_r0.4": {
+      "genes": 173,
+      "penalizer": 1.0,
+      "metabric_cv_c_index": 0.7064,
+      "scanb_recommended": {
+        "c_index": 0.714,
+        "95ci": [
+          0.66,
+          0.765
+        ]
+      },
+      "tcga_he_vs_rna_score_r": 0.733,
+      "tcga_distant_he": {
+        "c_index": 0.575,
+        "95ci": [
+          0.436,
+          0.693
+        ]
+      },
+      "tcga_distant_rna": {
+        "c_index": 0.611,
+        "95ci": [
+          0.466,
+          0.749
+        ]
+      }
+    },
+    "hr1045_r0.5": {
+      "genes": 77,
+      "penalizer": 0.3,
+      "metabric_cv_c_index": 0.6949,
+      "scanb_recommended": {
+        "c_index": 0.695,
+        "95ci": [
+          0.641,
+          0.746
+        ]
+      },
+      "tcga_he_vs_rna_score_r": 0.708,
+      "tcga_distant_he": {
+        "c_index": 0.589,
+        "95ci": [
+          0.441,
+          0.734
+        ]
+      },
+      "tcga_distant_rna": {
+        "c_index": 0.644,
+        "95ci": [
+          0.508,
+          0.772
+        ]
+      }
+    }
+  }
+}

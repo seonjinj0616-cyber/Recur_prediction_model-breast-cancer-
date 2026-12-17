@@ -1,0 +1,26 @@
+{
+  "patients": 515,
+  "distant_recorded": 20,
+  "pfi_events": 39,
+  "dss_events": 17,
+  "pfi_without_distant": 19,
+  "pfi_without_distant_local_or_new_primary": 11,
+  "pfi_without_distant_type_missing": 9,
+  "dss_death_without_distant": 5,
+  "follow_up_with_tumor_without_distant": 13,
+  "suspected_unrecorded_distant": 9,
+  "sites_with_followup_over_5y": "10 of 31",
+  "followup_median_years": 2.1,
+  "sensitivity": {
+    "recorded distant": {
+      "events_10y": 20,
+      "he_c_index": 0.607,
+      "rna_c_index": 0.626
+    },
+    "+ suspected unrecorded": {
+      "events_10y": 28,
+      "he_c_index": 0.646,
+      "rna_c_index": 0.623
+    }
+  }
+}

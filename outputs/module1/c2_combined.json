@@ -1,0 +1,294 @@
+{
+  "metabric_hazard_ratios": {
+    "npi": {
+      "npi": 1.685
+    },
+    "score+npi": {
+      "score": 2.332,
+      "npi": 1.344
+    },
+    "clinical": {
+      "t_stage": 1.695,
+      "log_nodes": 1.763,
+      "age": 1.0
+    },
+    "score+clinical": {
+      "score": 2.473,
+      "t_stage": 1.509,
+      "log_nodes": 1.619,
+      "age": 1.007
+    },
+    "cts5": {
+      "cts5": 2.2
+    },
+    "score+cts5": {
+      "score": 2.377,
+      "cts5": 1.825
+    }
+  },
+  "SCAN-B recommended (RNA)": {
+    "n": 3053,
+    "events": 124,
+    "npi": {
+      "c_index": 0.695,
+      "95ci": [
+        0.647,
+        0.742
+      ]
+    },
+    "cts5": {
+      "c_index": 0.701,
+      "95ci": [
+        0.655,
+        0.744
+      ]
+    },
+    "score": {
+      "c_index": 0.713,
+      "95ci": [
+        0.655,
+        0.766
+      ]
+    },
+    "score+npi": {
+      "c_index": 0.727,
+      "95ci": [
+        0.674,
+        0.774
+      ]
+    },
+    "score+cts5": {
+      "c_index": 0.744,
+      "95ci": [
+        0.693,
+        0.79
+      ]
+    },
+    "score+npi minus npi": {
+      "mean": 0.032,
+      "95ci": [
+        -0.019,
+        0.082
+      ]
+    },
+    "score+cts5 minus cts5": {
+      "mean": 0.042,
+      "95ci": [
+        -0.007,
+        0.09
+      ]
+    }
+  },
+  "HistologyHSI-BC HR+/HER2- (H&E)": {
+    "n": 33,
+    "events": 14,
+    "npi": {
+      "c_index": 0.807,
+      "95ci": [
+        0.687,
+        0.913
+      ]
+    },
+    "cts5": {
+      "c_index": 0.845,
+      "95ci": [
+        0.754,
+        0.926
+      ]
+    },
+    "score": {
+      "c_index": 0.702,
+      "95ci": [
+        0.541,
+        0.836
+      ]
+    },
+    "score+npi": {
+      "c_index": 0.738,
+      "95ci": [
+        0.587,
+        0.862
+      ]
+    },
+    "score+cts5": {
+      "c_index": 0.804,
+      "95ci": [
+        0.677,
+        0.906
+      ]
+    },
+    "score+npi minus npi": {
+      "mean": -0.072,
+      "95ci": [
+        -0.179,
+        0.025
+      ]
+    },
+    "score+cts5 minus cts5": {
+      "mean": -0.043,
+      "95ci": [
+        -0.142,
+        0.041
+      ]
+    }
+  },
+  "HistologyHSI-BC all 47 (H&E)": {
+    "n": 47,
+    "events": 22,
+    "npi": {
+      "c_index": 0.776,
+      "95ci": [
+        0.689,
+        0.869
+      ]
+    },
+    "cts5": {
+      "c_index": 0.819,
+      "95ci": [
+        0.743,
+        0.894
+      ]
+    },
+    "score": {
+      "c_index": 0.701,
+      "95ci": [
+        0.575,
+        0.818
+      ]
+    },
+    "score+npi": {
+      "c_index": 0.734,
+      "95ci": [
+        0.612,
+        0.841
+      ]
+    },
+    "score+cts5": {
+      "c_index": 0.776,
+      "95ci": [
+        0.667,
+        0.87
+      ]
+    },
+    "score+npi minus npi": {
+      "mean": -0.042,
+      "95ci": [
+        -0.12,
+        0.03
+      ]
+    },
+    "score+cts5 minus cts5": {
+      "mean": -0.046,
+      "95ci": [
+        -0.124,
+        0.024
+      ]
+    }
+  },
+  "TCGA HR+/HER2- (H&E CV)": {
+    "n": 513,
+    "events": 20,
+    "clinical": {
+      "c_index": 0.609,
+      "95ci": [
+        0.457,
+        0.771
+      ]
+    },
+    "cts5": {
+      "c_index": 0.652,
+      "95ci": [
+        0.541,
+        0.768
+      ]
+    },
+    "score": {
+      "c_index": 0.629,
+      "95ci": [
+        0.475,
+        0.757
+      ]
+    },
+    "score+clinical": {
+      "c_index": 0.661,
+      "95ci": [
+        0.525,
+        0.783
+      ]
+    },
+    "score+cts5": {
+      "c_index": 0.654,
+      "95ci": [
+        0.523,
+        0.767
+      ]
+    },
+    "score+clinical minus clinical": {
+      "mean": 0.047,
+      "95ci": [
+        -0.134,
+        0.211
+      ]
+    },
+    "score+cts5 minus cts5": {
+      "mean": -0.002,
+      "95ci": [
+        -0.159,
+        0.13
+      ]
+    }
+  },
+  "TCGA HR+/HER2- read grade only (H&E CV)": {
+    "n": 499,
+    "events": 18,
+    "clinical": {
+      "c_index": 0.598,
+      "95ci": [
+        0.423,
+        0.767
+      ]
+    },
+    "cts5": {
+      "c_index": 0.653,
+      "95ci": [
+        0.52,
+        0.776
+      ]
+    },
+    "score": {
+      "c_index": 0.629,
+      "95ci": [
+        0.478,
+        0.76
+      ]
+    },
+    "score+clinical": {
+      "c_index": 0.655,
+      "95ci": [
+        0.507,
+        0.785
+      ]
+    },
+    "score+cts5": {
+      "c_index": 0.653,
+      "95ci": [
+        0.507,
+        0.774
+      ]
+    },
+    "score+clinical minus clinical": {
+      "mean": 0.057,
+      "95ci": [
+        -0.145,
+        0.227
+      ]
+    },
+    "score+cts5 minus cts5": {
+      "mean": -0.0,
+      "95ci": [
+        -0.188,
+        0.14
+      ]
+    }
+  }
+}

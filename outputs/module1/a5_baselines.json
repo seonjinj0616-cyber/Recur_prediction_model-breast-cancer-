@@ -1,0 +1,148 @@
+{
+  "metabric": {
+    "all HR+/HER2-": {
+      "n": 1251,
+      "events_10y": 229,
+      "pseudo_rs": {
+        "c_index": 0.632,
+        "c_index_95ci": [
+          0.598,
+          0.665
+        ]
+      },
+      "proliferation": {
+        "c_index": 0.672,
+        "c_index_95ci": [
+          0.644,
+          0.705
+        ]
+      },
+      "sequoia": {
+        "c_index": 0.579,
+        "c_index_95ci": [
+          0.546,
+          0.616
+        ]
+      },
+      "npi": {
+        "c_index": 0.677,
+        "c_index_95ci": [
+          0.64,
+          0.706
+        ]
+      }
+    },
+    "recommended": {
+      "n": 989,
+      "events_10y": 154,
+      "pseudo_rs": {
+        "c_index": 0.625,
+        "c_index_95ci": [
+          0.59,
+          0.664
+        ]
+      },
+      "proliferation": {
+        "c_index": 0.678,
+        "c_index_95ci": [
+          0.634,
+          0.72
+        ]
+      },
+      "sequoia": {
+        "c_index": 0.58,
+        "c_index_95ci": [
+          0.531,
+          0.621
+        ]
+      },
+      "npi": {
+        "c_index": 0.638,
+        "c_index_95ci": [
+          0.589,
+          0.684
+        ]
+      }
+    }
+  },
+  "scanb": {
+    "all HR+/HER2-": {
+      "n": 3587,
+      "events_10y": 203,
+      "pseudo_rs": {
+        "c_index": 0.682,
+        "c_index_95ci": [
+          0.649,
+          0.719
+        ]
+      },
+      "proliferation": {
+        "c_index": 0.654,
+        "c_index_95ci": [
+          0.619,
+          0.693
+        ]
+      },
+      "sequoia": {
+        "c_index": 0.687,
+        "c_index_95ci": [
+          0.647,
+          0.727
+        ]
+      },
+      "npi": {
+        "c_index": 0.762,
+        "c_index_95ci": [
+          0.727,
+          0.798
+        ]
+      },
+      "ror": {
+        "c_index": 0.637,
+        "c_index_95ci": [
+          0.597,
+          0.676
+        ]
+      }
+    },
+    "recommended": {
+      "n": 3053,
+      "events_10y": 124,
+      "pseudo_rs": {
+        "c_index": 0.702,
+        "c_index_95ci": [
+          0.657,
+          0.745
+        ]
+      },
+      "proliferation": {
+        "c_index": 0.663,
+        "c_index_95ci": [
+          0.61,
+          0.715
+        ]
+      },
+      "sequoia": {
+        "c_index": 0.702,
+        "c_index_95ci": [
+          0.65,
+          0.749
+        ]
+      },
+      "npi": {
+        "c_index": 0.695,
+        "c_index_95ci": [
+          0.653,
+          0.742
+        ]
+      },
+      "ror": {
+        "c_index": 0.655,
+        "c_index_95ci": [
+          0.598,
+          0.702
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "scanb_recalibration": {
+    "beta": 1.228,
+    "S0_10y": 0.9516
+  },
+  "tcga_relation": {
+    "rna_given_he": {
+      "a": -0.008,
+      "b": 1.001,
+      "sigma": 0.455
+    },
+    "he_given_rna": {
+      "c": 0.008,
+      "d": 0.491,
+      "noise_sd": 0.319
+    },
+    "r": 0.701,
+    "sd_he": 0.446,
+    "sd_rna": 0.637
+  },
+  "simulation_scanb_validation_half": {
+    "observed_10y_%": 7.5,
+    "rna_score_reference": {
+      "mean_pred_%": 6.4,
+      "c_index": 0.703
+    },
+    "naive": {
+      "mean_pred_%": 5.7,
+      "c_index": 0.644,
+      "quintiles_pred_vs_obs_%": [
+        [
+          2.5,
+          4.5
+        ],
+        [
+          3.7,
+          4.3
+        ],
+        [
+          4.9,
+          6.7
+        ],
+        [
+          6.5,
+          8.5
+        ],
+        [
+          10.9,
+          13.3
+        ]
+      ],
+      "groups_share_and_observed_%": {
+        "low (<5%)": [
+          52.0,
+          4.8
+        ],
+        "intermediate (5-10%)": [
+          38.3,
+          9.0
+        ],
+        "high (>=10%)": [
+          9.7,
+          15.6
+        ]
+      }
+    },
+    "stretch": {
+      "mean_pred_%": 6.4,
+      "c_index": 0.644,
+      "quintiles_pred_vs_obs_%": [
+        [
+          1.8,
+          4.5
+        ],
+        [
+          3.2,
+          4.3
+        ],
+        [
+          4.8,
+          6.7
+        ],
+        [
+          7.2,
+          8.5
+        ],
+        [
+          15.1,
+          13.3
+        ]
+      ],
+      "groups_share_and_observed_%": {
+        "low (<5%)": [
+          52.9,
+          4.8
+        ],
+        "intermediate (5-10%)": [
+          30.5,
+          8.7
+        ],
+        "high (>=10%)": [
+          16.6,
+          14.1
+        ]
+      }
+    },
+    "conditional": {
+      "mean_pred_%": 6.5,
+      "c_index": 0.644,
+      "quintiles_pred_vs_obs_%": [
+        [
+          2.8,
+          4.5
+        ],
+        [
+          4.3,
+          4.3
+        ],
+        [
+          5.6,
+          6.7
+        ],
+        [
+          7.4,
+          8.5
+        ],
+        [
+          12.2,
+          13.3
+        ]
+      ],
+      "groups_share_and_observed_%": {
+        "low (<5%)": [
+          41.6,
+          4.5
+        ],
+        "intermediate (5-10%)": [
+          44.9,
+          8.1
+        ],
+        "high (>=10%)": [
+          13.5,
+          14.5
+        ]
+      }
+    }
+  },
+  "tcga_group_agreement": {
+    "rna_groups_%": {
+      "low (<5%)": 51.7,
+      "intermediate (5-10%)": 27.7,
+      "high (>=10%)": 20.7
+    },
+    "naive": {
+      "agreement_%": 61.6,
+      "groups_%": {
+        "low (<5%)": 53.0,
+        "intermediate (5-10%)": 35.5,
+        "high (>=10%)": 11.5
+      }
+    },
+    "stretch": {
+      "agreement_%": 62.4,
+      "groups_%": {
+        "low (<5%)": 53.6,
+        "intermediate (5-10%)": 27.3,
+        "high (>=10%)": 19.1
+      }
+    },
+    "conditional": {
+      "agreement_%": 61.0,
+      "groups_%": {
+        "low (<5%)": 41.7,
+        "intermediate (5-10%)": 43.1,
+        "high (>=10%)": 15.2
+      }
+    }
+  },
+  "hsi_hr_groups": {
+    "naive": {
+      "low (<5%)": {
+        "n": 16,
+        "relapse": 4
+      },
+      "intermediate (5-10%)": {
+        "n": 14,
+        "relapse": 8
+      },
+      "high (>=10%)": {
+        "n": 3,
+        "relapse": 2
+      }
+    },
+    "stretch": {
+      "low (<5%)": {
+        "n": 16,
+        "relapse": 4
+      },
+      "intermediate (5-10%)": {
+        "n": 12,
+        "relapse": 7
+      },
+      "high (>=10%)": {
+        "n": 5,
+        "relapse": 3
+      }
+    },
+    "conditional": {
+      "low (<5%)": {
+        "n": 9,
+        "relapse": 2
+      },
+      "intermediate (5-10%)": {
+        "n": 20,
+        "relapse": 10
+      },
+      "high (>=10%)": {
+        "n": 4,
+        "relapse": 2
+      }
+    }
+  }
+}

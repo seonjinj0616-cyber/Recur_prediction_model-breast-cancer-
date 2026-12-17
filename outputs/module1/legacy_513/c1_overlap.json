@@ -1,0 +1,49 @@
+{
+  "p_file": "p_genes_matched_dx1_tss.csv",
+  "universe": 12758,
+  "P": 3705,
+  "R": 454,
+  "P∩R": 243,
+  "expected": 131.8,
+  "fold": 1.84,
+  "hypergeom_p": 8.93e-29,
+  "R_in_P_frac": 0.535,
+  "direction_P∩R": {
+    "risk": 148,
+    "protective": 95
+  },
+  "direction_R": {
+    "risk": 305,
+    "protective": 149
+  },
+  "modules": {
+    "P∩R": {
+      "proliferation": 108,
+      "immune": 5,
+      "stroma": 11,
+      "estrogen": 12,
+      "other": 107
+    },
+    "R": {
+      "proliferation": 140,
+      "immune": 7,
+      "stroma": 14,
+      "estrogen": 14,
+      "other": 279
+    },
+    "P": {
+      "proliferation": 253,
+      "immune": 389,
+      "stroma": 696,
+      "estrogen": 192,
+      "other": 2175
+    },
+    "all": {
+      "proliferation": 438,
+      "immune": 618,
+      "stroma": 791,
+      "estrogen": 365,
+      "other": 10546
+    }
+  }
+}

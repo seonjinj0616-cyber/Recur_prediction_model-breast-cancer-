@@ -1,0 +1,88 @@
+{
+  "tcga_cv_r_with_rna_score": 0.673,
+  "primary (HR+/HER2-)": {
+    "TCGA (CV)": {
+      "n": 513,
+      "events": 20,
+      "c_index": 0.603,
+      "95ci": [
+        0.49,
+        0.724
+      ],
+      "measured_rna_score": {
+        "n": 513,
+        "events": 20,
+        "c_index": 0.652,
+        "95ci": [
+          0.523,
+          0.787
+        ]
+      }
+    },
+    "HistologyHSI-BC": {
+      "n": 33,
+      "events": 14,
+      "c_index": 0.726,
+      "95ci": [
+        0.569,
+        0.853
+      ],
+      "npi": {
+        "n": 33,
+        "events": 14,
+        "c_index": 0.807,
+        "95ci": [
+          0.688,
+          0.919
+        ]
+      }
+    },
+    "pooled (stratified)": {
+      "n": 546,
+      "events": 34,
+      "c_index": 0.61,
+      "95ci": [
+        0.494,
+        0.729
+      ]
+    }
+  },
+  "secondary": {
+    "TCGA recommended (CV)": {
+      "n": 377,
+      "events": 12,
+      "c_index": 0.618,
+      "95ci": [
+        0.451,
+        0.751
+      ],
+      "measured_rna_score": {
+        "n": 377,
+        "events": 12,
+        "c_index": 0.618,
+        "95ci": [
+          0.452,
+          0.772
+        ]
+      }
+    },
+    "HistologyHSI-BC all 47": {
+      "n": 47,
+      "events": 22,
+      "c_index": 0.732,
+      "95ci": [
+        0.618,
+        0.836
+      ],
+      "npi": {
+        "n": 47,
+        "events": 22,
+        "c_index": 0.776,
+        "95ci": [
+          0.689,
+          0.859
+        ]
+      }
+    }
+  }
+}

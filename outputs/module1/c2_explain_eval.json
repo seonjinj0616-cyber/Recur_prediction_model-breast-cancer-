@@ -1,0 +1,131 @@
+{
+  "tcga_cv_r_with_measured": {
+    "proliferation": 0.522,
+    "estrogen": 0.465,
+    "stroma": 0.372,
+    "immune": 0.432,
+    "other": 0.625,
+    "total": 0.679
+  },
+  "tcga_measured_variance_share_%": {
+    "proliferation": 35.6,
+    "estrogen": 2.2,
+    "stroma": 3.4,
+    "immune": 1.2,
+    "other": 57.6
+  },
+  "tcga_pathology": {
+    "proliferation vs mitosis": {
+      "H&E": {
+        "spearman": 0.496,
+        "p": 2.4e-32,
+        "n": 499
+      },
+      "RNA (ceiling)": {
+        "spearman": 0.414,
+        "p": 4.7e-22,
+        "n": 499
+      }
+    },
+    "proliferation vs pleomorphism": {
+      "H&E": {
+        "spearman": 0.462,
+        "p": 7.5e-28,
+        "n": 500
+      },
+      "RNA (ceiling)": {
+        "spearman": 0.387,
+        "p": 2.5e-19,
+        "n": 500
+      }
+    },
+    "estrogen vs er_pct": {
+      "H&E": {
+        "spearman": -0.223,
+        "p": 0.0002,
+        "n": 275
+      },
+      "RNA (ceiling)": {
+        "spearman": -0.142,
+        "p": 0.018,
+        "n": 275
+      }
+    },
+    "estrogen vs pr_pct": {
+      "H&E": {
+        "spearman": -0.086,
+        "p": 0.18,
+        "n": 248
+      },
+      "RNA (ceiling)": {
+        "spearman": -0.26,
+        "p": 3.3e-05,
+        "n": 248
+      }
+    },
+    "immune vs inflammation": {
+      "H&E": {
+        "auc": 0.461,
+        "n": 499,
+        "positive": 115
+      },
+      "RNA (ceiling)": {
+        "auc": 0.442,
+        "n": 499,
+        "positive": 115
+      }
+    },
+    "stroma vs epithelial_area": {
+      "H&E": {
+        "spearman": -0.403,
+        "p": 6.8e-21,
+        "n": 498
+      },
+      "RNA (ceiling)": {
+        "spearman": -0.283,
+        "p": 1.4e-10,
+        "n": 498
+      }
+    }
+  },
+  "hsi": {
+    "proliferation vs Ki67 high": {
+      "auc": 0.721,
+      "n": 47,
+      "positive": 33
+    },
+    "proliferation vs grade": {
+      "spearman": 0.675,
+      "p": 1.9e-07,
+      "n": 47
+    },
+    "total vs Ki67 high": {
+      "auc": 0.716,
+      "n": 47,
+      "positive": 33
+    },
+    "estrogen vs ER positive (low contribution expected)": {
+      "auc": 0.901,
+      "n": 47,
+      "positive": 38
+    },
+    "estrogen vs PR positive (low contribution expected)": {
+      "auc": 0.771,
+      "n": 47,
+      "positive": 32
+    }
+  },
+  "module_reliability": {
+    "proliferation": "reliable",
+    "estrogen": "low",
+    "stroma": "low",
+    "immune": "low",
+    "other": "reliable"
+  },
+  "hsi_main_driver_counts": {
+    "other": 30,
+    "proliferation": 15,
+    "stroma": 1,
+    "estrogen": 1
+  }
+}

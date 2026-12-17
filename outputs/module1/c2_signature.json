@@ -1,0 +1,238 @@
+{
+  "genes": 272,
+  "penalizer": 1.0,
+  "metabric_cv_c_index": {
+    "0.01": 0.6351,
+    "0.03": 0.6704,
+    "0.1": 0.7038,
+    "0.3": 0.7193,
+    "1.0": 0.7209,
+    "3.0": 0.7157
+  },
+  "metabric_train": {
+    "n": 1251,
+    "events_10y": 229
+  },
+  "scanb": {
+    "recommended": {
+      "n": 3053,
+      "events_10y": 124,
+      "c2_raw": {
+        "c_index": 0.713,
+        "c_index_95ci": [
+          0.652,
+          0.767
+        ]
+      },
+      "pseudo_rs": {
+        "c_index": 0.702,
+        "c_index_95ci": [
+          0.638,
+          0.751
+        ]
+      },
+      "proliferation": {
+        "c_index": 0.663,
+        "c_index_95ci": [
+          0.601,
+          0.716
+        ]
+      },
+      "sequoia": {
+        "c_index": 0.702,
+        "c_index_95ci": [
+          0.642,
+          0.746
+        ]
+      },
+      "npi": {
+        "c_index": 0.695,
+        "c_index_95ci": [
+          0.643,
+          0.736
+        ]
+      },
+      "ror": {
+        "c_index": 0.655,
+        "c_index_95ci": [
+          0.59,
+          0.708
+        ]
+      },
+      "random_sets": {
+        "mean": 0.701,
+        "95%": [
+          0.675,
+          0.73
+        ],
+        "c2_better_than_%": 81.0
+      },
+      "groups": {
+        "low": {
+          "n": 1017,
+          "events": 16,
+          "recurrence_10y_%": 2.6
+        },
+        "intermediate": {
+          "n": 1140,
+          "events": 31,
+          "recurrence_10y_%": 5.8
+        },
+        "high": {
+          "n": 938,
+          "events": 80,
+          "recurrence_10y_%": 13.2
+        }
+      },
+      "npi_low_groups": {
+        "low": {
+          "n": 712,
+          "events": 6,
+          "recurrence_10y_%": 1.7
+        },
+        "intermediate": {
+          "n": 663,
+          "events": 13,
+          "recurrence_10y_%": 3.4
+        },
+        "high": {
+          "n": 257,
+          "events": 14,
+          "recurrence_10y_%": 8.5
+        }
+      },
+      "calibration_quintiles": [
+        {
+          "predicted_%": 8.4,
+          "observed_%": 2.1
+        },
+        {
+          "predicted_%": 12.6,
+          "observed_%": 2.6
+        },
+        {
+          "predicted_%": 16.6,
+          "observed_%": 7.0
+        },
+        {
+          "predicted_%": 22.8,
+          "observed_%": 6.2
+        },
+        {
+          "predicted_%": 40.7,
+          "observed_%": 17.0
+        }
+      ]
+    },
+    "all HR+/HER2-": {
+      "n": 3587,
+      "events_10y": 203,
+      "c2_raw": {
+        "c_index": 0.697,
+        "c_index_95ci": [
+          0.662,
+          0.735
+        ]
+      },
+      "pseudo_rs": {
+        "c_index": 0.682,
+        "c_index_95ci": [
+          0.644,
+          0.717
+        ]
+      },
+      "proliferation": {
+        "c_index": 0.654,
+        "c_index_95ci": [
+          0.612,
+          0.695
+        ]
+      },
+      "sequoia": {
+        "c_index": 0.687,
+        "c_index_95ci": [
+          0.645,
+          0.732
+        ]
+      },
+      "npi": {
+        "c_index": 0.762,
+        "c_index_95ci": [
+          0.724,
+          0.798
+        ]
+      },
+      "ror": {
+        "c_index": 0.637,
+        "c_index_95ci": [
+          0.593,
+          0.681
+        ]
+      },
+      "random_sets": {
+        "mean": 0.692,
+        "95%": [
+          0.666,
+          0.717
+        ],
+        "c2_better_than_%": 63.0
+      },
+      "groups": {
+        "low": {
+          "n": 1179,
+          "events": 26,
+          "recurrence_10y_%": 3.5
+        },
+        "intermediate": {
+          "n": 1351,
+          "events": 63,
+          "recurrence_10y_%": 8.3
+        },
+        "high": {
+          "n": 1234,
+          "events": 132,
+          "recurrence_10y_%": 16.2
+        }
+      },
+      "npi_low_groups": {
+        "low": {
+          "n": 739,
+          "events": 6,
+          "recurrence_10y_%": 1.6
+        },
+        "intermediate": {
+          "n": 683,
+          "events": 13,
+          "recurrence_10y_%": 3.3
+        },
+        "high": {
+          "n": 258,
+          "events": 14,
+          "recurrence_10y_%": 8.4
+        }
+      },
+      "calibration_quintiles": [
+        {
+          "predicted_%": 8.6,
+          "observed_%": 2.5
+        },
+        {
+          "predicted_%": 12.9,
+          "observed_%": 4.5
+        },
+        {
+          "predicted_%": 17.1,
+          "observed_%": 10.1
+        },
+        {
+          "predicted_%": 24.0,
+          "observed_%": 9.3
+        },
+        {
+          "predicted_%": 42.1,
+          "observed_%": 20.3
+        }
+      ]
+    }
+  }
+}

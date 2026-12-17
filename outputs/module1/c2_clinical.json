@@ -1,0 +1,68 @@
+{
+  "metabric_hr": {
+    "clinical": {
+      "t_stage": 1.695,
+      "log_nodes": 1.763,
+      "age": 1.0
+    },
+    "c2+clinical": {
+      "c2": 2.354,
+      "t_stage": 1.509,
+      "log_nodes": 1.607,
+      "age": 1.007
+    }
+  },
+  "tcga_pfi": {
+    "n": 482,
+    "events_10y": 37,
+    "clinical only": {
+      "c_index": 0.638,
+      "95ci": [
+        0.532,
+        0.735
+      ]
+    },
+    "truth only": {
+      "c_index": 0.562,
+      "95ci": [
+        0.47,
+        0.66
+      ]
+    },
+    "truth + clinical": {
+      "c_index": 0.626,
+      "95ci": [
+        0.544,
+        0.711
+      ]
+    },
+    "gene only": {
+      "c_index": 0.556,
+      "95ci": [
+        0.47,
+        0.641
+      ]
+    },
+    "gene + clinical": {
+      "c_index": 0.612,
+      "95ci": [
+        0.53,
+        0.694
+      ]
+    },
+    "direct only": {
+      "c_index": 0.56,
+      "95ci": [
+        0.461,
+        0.65
+      ]
+    },
+    "direct + clinical": {
+      "c_index": 0.613,
+      "95ci": [
+        0.527,
+        0.696
+      ]
+    }
+  }
+}

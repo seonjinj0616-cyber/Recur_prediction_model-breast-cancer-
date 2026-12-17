@@ -1,0 +1,102 @@
+{
+  "scanb_validation_half": {
+    "n": 1532,
+    "events_10y": 63,
+    "observed_10y_%": 7.5,
+    "pseudo_rs_groups_dr10y_%": {
+      "low": 0.8,
+      "intermediate": 7.8,
+      "high": 13.4
+    },
+    "rna_score (r = 1)": {
+      "1_c_index": 0.7,
+      "2_rs_not_high_n": 1300.0,
+      "2_rs_not_high_events": 40.0,
+      "2_our_high_share_%": 5.3,
+      "2_dr10y_our_high_%": 13.6,
+      "2_dr10y_our_rest_%": 6.0,
+      "2_events_caught_by_our_high_%": 10.0,
+      "3_our_low_share_%": 58.2,
+      "3_rs_high_within_our_low_%": 0.6,
+      "3_rs_high_sent_to_our_low_%": 2.2,
+      "3_dr10y_our_low_%": 3.3,
+      "3_events_in_our_low": 17.0
+    },
+    "cts5": {
+      "1_c_index": 0.677,
+      "2_rs_not_high_n": 1300.0,
+      "2_rs_not_high_events": 40.0,
+      "2_our_high_share_%": 18.8,
+      "2_dr10y_our_high_%": 9.7,
+      "2_dr10y_our_rest_%": 5.7,
+      "2_events_caught_by_our_high_%": 30.0,
+      "3_our_low_share_%": 46.2,
+      "3_rs_high_within_our_low_%": 7.2,
+      "3_rs_high_sent_to_our_low_%": 22.0,
+      "3_dr10y_our_low_%": 3.4,
+      "3_events_in_our_low": 14.0
+    },
+    "pseudo_rs_c_index": 0.726,
+    "he_hr_only (r = 0.679)": {
+      "1_c_index": 0.634,
+      "2_rs_not_high_n": 1300.0,
+      "2_rs_not_high_events": 40.0,
+      "2_our_high_share_%": 7.5,
+      "2_dr10y_our_high_%": 12.0,
+      "2_dr10y_our_rest_%": 6.0,
+      "2_events_caught_by_our_high_%": 15.2,
+      "3_our_low_share_%": 41.0,
+      "3_rs_high_within_our_low_%": 2.7,
+      "3_rs_high_sent_to_our_low_%": 7.3,
+      "3_dr10y_our_low_%": 4.6,
+      "3_events_in_our_low": 15.8
+    },
+    "he_plus_other (r = 0.701)": {
+      "1_c_index": 0.642,
+      "2_rs_not_high_n": 1300.0,
+      "2_rs_not_high_events": 40.0,
+      "2_our_high_share_%": 7.4,
+      "2_dr10y_our_high_%": 13.2,
+      "2_dr10y_our_rest_%": 5.9,
+      "2_events_caught_by_our_high_%": 14.2,
+      "3_our_low_share_%": 42.0,
+      "3_rs_high_within_our_low_%": 2.6,
+      "3_rs_high_sent_to_our_low_%": 7.3,
+      "3_dr10y_our_low_%": 4.9,
+      "3_events_in_our_low": 16.1
+    }
+  },
+  "tcga_recommended": {
+    "n": 377,
+    "events": 12,
+    "pseudo_rs_c_index": 0.455,
+    "he_hr_only": {
+      "1_c_index": 0.65,
+      "2_rs_not_high_n": 318.0,
+      "2_rs_not_high_events": 10.0,
+      "2_our_high_share_%": 10.1,
+      "2_dr10y_our_high_%": 10.0,
+      "2_dr10y_our_rest_%": 8.2,
+      "2_events_caught_by_our_high_%": 10.0,
+      "3_our_low_share_%": 44.0,
+      "3_rs_high_within_our_low_%": 4.2,
+      "3_rs_high_sent_to_our_low_%": 11.9,
+      "3_dr10y_our_low_%": 4.5,
+      "3_events_in_our_low": 3.0
+    },
+    "he_plus_other": {
+      "1_c_index": 0.665,
+      "2_rs_not_high_n": 318.0,
+      "2_rs_not_high_events": 10.0,
+      "2_our_high_share_%": 8.8,
+      "2_dr10y_our_high_%": 4.3,
+      "2_dr10y_our_rest_%": 9.4,
+      "2_events_caught_by_our_high_%": 10.0,
+      "3_our_low_share_%": 43.5,
+      "3_rs_high_within_our_low_%": 4.3,
+      "3_rs_high_sent_to_our_low_%": 11.9,
+      "3_dr10y_our_low_%": 9.5,
+      "3_events_in_our_low": 4.0
+    }
+  }
+}

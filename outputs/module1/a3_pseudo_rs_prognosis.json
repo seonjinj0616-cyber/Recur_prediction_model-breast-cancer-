@@ -1,0 +1,210 @@
+{
+  "metabric": {
+    "all HR+/HER2-": {
+      "n": 1251,
+      "events_10y": 229,
+      "c_index": 0.632,
+      "c_index_95ci": [
+        0.598,
+        0.665
+      ],
+      "hr_per_sd": 1.33,
+      "hr_95ci": [
+        1.19,
+        1.48
+      ],
+      "hr_p": 2.968994070617176e-07,
+      "km": {
+        "low": {
+          "n": 206,
+          "events": 18,
+          "dr_10y_pct": 10.1
+        },
+        "intermediate": {
+          "n": 843,
+          "events": 156,
+          "dr_10y_pct": 21.4
+        },
+        "high": {
+          "n": 202,
+          "events": 55,
+          "dr_10y_pct": 28.8
+        }
+      },
+      "logrank_3group_p": 8.166433011417722e-06,
+      "logrank_high_vs_rest_p": 0.00036053074718328445
+    },
+    "recommended": {
+      "n": 989,
+      "events_10y": 154,
+      "c_index": 0.625,
+      "c_index_95ci": [
+        0.59,
+        0.664
+      ],
+      "hr_per_sd": 1.33,
+      "hr_95ci": [
+        1.16,
+        1.52
+      ],
+      "hr_p": 2.79344204330876e-05,
+      "km": {
+        "low": {
+          "n": 165,
+          "events": 16,
+          "dr_10y_pct": 11.6
+        },
+        "intermediate": {
+          "n": 658,
+          "events": 95,
+          "dr_10y_pct": 16.8
+        },
+        "high": {
+          "n": 166,
+          "events": 43,
+          "dr_10y_pct": 27.5
+        }
+      },
+      "logrank_3group_p": 8.818746527750373e-05,
+      "logrank_high_vs_rest_p": 5.1647103791041146e-05
+    },
+    "recommended + endocrine only": {
+      "n": 632,
+      "events_10y": 94,
+      "c_index": 0.596,
+      "c_index_95ci": [
+        0.534,
+        0.657
+      ],
+      "hr_per_sd": 1.28,
+      "hr_95ci": [
+        1.08,
+        1.54
+      ],
+      "hr_p": 0.005792232180818869,
+      "km": {
+        "low": {
+          "n": 108,
+          "events": 13,
+          "dr_10y_pct": 14.5
+        },
+        "intermediate": {
+          "n": 421,
+          "events": 55,
+          "dr_10y_pct": 15.6
+        },
+        "high": {
+          "n": 103,
+          "events": 26,
+          "dr_10y_pct": 27.0
+        }
+      },
+      "logrank_3group_p": 0.003917914026838512,
+      "logrank_high_vs_rest_p": 0.0009077735942456286
+    }
+  },
+  "scanb": {
+    "all HR+/HER2-": {
+      "n": 3764,
+      "events_10y": 221,
+      "c_index": 0.689,
+      "c_index_95ci": [
+        0.656,
+        0.718
+      ],
+      "hr_per_sd": 1.77,
+      "hr_95ci": [
+        1.56,
+        2.01
+      ],
+      "hr_p": 4.434295051112189e-19,
+      "km": {
+        "low": {
+          "n": 589,
+          "events": 16,
+          "dr_10y_pct": 5.5
+        },
+        "intermediate": {
+          "n": 2542,
+          "events": 130,
+          "dr_10y_pct": 8.5
+        },
+        "high": {
+          "n": 633,
+          "events": 75,
+          "dr_10y_pct": 16.7
+        }
+      },
+      "logrank_3group_p": 8.360226464439036e-14,
+      "logrank_high_vs_rest_p": 9.692534626183403e-14
+    },
+    "recommended": {
+      "n": 3095,
+      "events_10y": 127,
+      "c_index": 0.705,
+      "c_index_95ci": [
+        0.655,
+        0.752
+      ],
+      "hr_per_sd": 1.91,
+      "hr_95ci": [
+        1.62,
+        2.25
+      ],
+      "hr_p": 1.408167820781888e-14,
+      "km": {
+        "low": {
+          "n": 520,
+          "events": 10,
+          "dr_10y_pct": 4.2
+        },
+        "intermediate": {
+          "n": 2092,
+          "events": 70,
+          "dr_10y_pct": 6.1
+        },
+        "high": {
+          "n": 483,
+          "events": 47,
+          "dr_10y_pct": 14.4
+        }
+      },
+      "logrank_3group_p": 4.675011141126932e-12,
+      "logrank_high_vs_rest_p": 1.4701428853355106e-12
+    },
+    "recommended + endocrine only": {
+      "n": 2076,
+      "events_10y": 80,
+      "c_index": 0.702,
+      "c_index_95ci": [
+        0.625,
+        0.763
+      ],
+      "hr_per_sd": 1.89,
+      "hr_95ci": [
+        1.56,
+        2.28
+      ],
+      "hr_p": 4.989836865169412e-11,
+      "km": {
+        "low": {
+          "n": 409,
+          "events": 9,
+          "dr_10y_pct": 4.9
+        },
+        "intermediate": {
+          "n": 1468,
+          "events": 46,
+          "dr_10y_pct": 5.5
+        },
+        "high": {
+          "n": 199,
+          "events": 25,
+          "dr_10y_pct": 17.3
+        }
+      },
+      "logrank_3group_p": 1.1113011642560699e-10,
+      "logrank_high_vs_rest_p": 1.8427188475167172e-11
+    }
+  }
+}
